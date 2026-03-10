@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FixMauiApp.AddTermPage"
+             Title="AddTermPage">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+            <Label 
+                Text="Term Title" />
+            <Entry
+                x:Name="TermTitleEntry"
+                Placeholder="Enter term title"/>
+            
+            <Label 
+                Text="Start Date" />
+            <DatePicker
+                x:Name="StartDatePicker"/>
+            
+            <Label 
+                Text="End Date" />
+            <DatePicker
+                x:Name="EndDatePicker"/>
+            
+            <Label
+                Text="Course One"/>
+            <Entry
+                x:Name="CourseOneEntry"/>
+
+            <Label
+                Text="Course Two"/>
+            <Entry
+                x:Name="CourseTwoEntry"/>
+            
+            <Label
+                Text="Course Three"/>
+            <Entry
+                x:Name="CourseThreeEntry"/>
+
+            <Label
+                Text="Course Four"/>
+            <Entry
+                x:Name="CourseFourEntry"/>
+
+            <Label
+                Text="Course Five"/>
+            <Entry
+                x:Name="CourseFiveEntry"/>
+
+            <Label
+                Text="Course Six"/>
+            <Entry
+                x:Name="CourseSixEntry"/>
+
+            <Button
+                Text="Save Term"
+                Clicked="SaveButton_Clicked"/>
+
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

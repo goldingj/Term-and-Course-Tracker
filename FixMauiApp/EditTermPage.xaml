@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FixMauiApp.EditTermPage"
+             Title="EditTermPage">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+        <Label 
+            Text="Edit Term"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center"/>
+
+        <Label Text="Term Title"/>
+        <Entry 
+            Text="{Binding TermTitle}"/>
+
+        <Label Text="Start Date"/>
+        <DatePicker Date="{Binding StartDate}"/>
+        <Label Text="End Date"/>
+        <DatePicker Date="{Binding EndDate}"/>
+
+        <CollectionView ItemsSource="{Binding Courses}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Border Padding="10" Margin="5" StrokeThickness="1" StrokeShape="RoundRectangle 8" >
+                        <HorizontalStackLayout Spacing="10">
+                            <Button Text="Edit"
+                                        Clicked="EditCourseBtn_Clicked"/>
+                            <Entry Text="{Binding CourseTitle}"/>
+                        </HorizontalStackLayout>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <Button
+            Text="Save Changes"
+            Clicked="SaveChangesBtn_Clicked"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

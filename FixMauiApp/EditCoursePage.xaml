@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FixMauiApp.EditCoursePage"
+             Title="EditCoursePage">
+    
+    <ScrollView>
+        <VerticalStackLayout Padding="20">
+        <Label 
+            Text="Edit Course"
+            FontSize="20"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+
+        <Label Text="Course Title"/>
+        <Entry 
+            Text="{Binding CourseTitle}"/>
+
+        <Picker
+            x:Name="CourseStatus"
+            Title="Course Status"
+            SelectedItem="{Binding CourseStatus}">
+            <Picker.ItemsSource>
+                <x:Array Type="{x:Type x:String}">
+                    <x:String>In Progress</x:String>
+                    <x:String>Complete</x:String>
+                    <x:String>Dropped</x:String>
+                    <x:String>Plan to Take</x:String>
+                </x:Array>
+            </Picker.ItemsSource>
+        </Picker>
+
+        <Label Text="Start Date"/>
+        <DatePicker Date="{Binding StartDate}"/>
+
+        <Label Text="End Date"/>
+        <DatePicker Date="{Binding EndDate}"/>
+
+        <Label Text="Instructor Name"/>
+        <Entry 
+            Text="{Binding InstructorName}"/>
+
+        <Label Text="Instructor Email"/>
+        <Entry 
+            Text="{Binding InstructorEmail}"/>
+
+        <Label Text="Instructor Phone"/>
+        <Entry 
+            Text="{Binding InstructorPhone}"/>
+            
+
+        <Label Text="Notes"/>
+        <Editor 
+            Text="{Binding Notes}"
+            AutoSize="TextChanges"/>
+
+            <Label Text="Assessments"/>
+            <CollectionView ItemsSource="{Binding Assessments}">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Border Padding="10" Margin="5" StrokeThickness="1" StrokeShape="RoundRectangle 8" >
+                            <HorizontalStackLayout Spacing="10">
+                                <Label Text="{Binding AssessmentType}"/>
+                                <Entry Text="{Binding AssessmentTitle}"/>
+
+                                <Label Text="Start Date"/>
+                                <DatePicker Date="{Binding StartDate}"/>
+
+                                <Label Text="End Date"/>
+                                <DatePicker Date="{Binding EndDate}"/>
+                            </HorizontalStackLayout>
+                        </Border>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+
+            <Button
+            Text="Save Course"
+            Clicked="SaveCourseBtn_Clicked"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

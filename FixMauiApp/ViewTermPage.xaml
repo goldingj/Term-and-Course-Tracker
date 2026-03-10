@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FixMauiApp.ViewTermPage"
+             Title="ViewTermPage">
+    <ScrollView>
+        <VerticalStackLayout>
+        <Label
+            Text="{Binding TermTitle}"
+            FontSize="Large"
+            FontAttributes="Bold"
+            Margin="10"/>
+
+        <Label
+            Text="Start Date: "/>
+        <Label
+            Text="{Binding StartDate}"/>
+
+        <Label
+            Text="End Date: "/>
+            <Label
+            Text="{Binding EndDate}"/>
+
+        <Label
+             Text="Courses"
+             FontAttributes="Bold"
+             FontSize="18"/>
+
+            <CollectionView ItemsSource="{Binding Courses}">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <HorizontalStackLayout>
+                            <Label Text="{Binding CourseTitle}" FontSize="16"/>
+                            <Button Text="View"
+                                    Clicked="ViewCourseBtn_Clicked"/>
+                        </HorizontalStackLayout>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+            
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

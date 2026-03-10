@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FixMauiApp.CurrentTermPage"
+             Title="CurrentTermPage">
+    <ScrollView>
+        <VerticalStackLayout>
+        <Label 
+            Text="You are not currently enrolled in a term"
+            FontAttributes="Bold"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center"
+            IsVisible="False"/>
+
+            <StackLayout x:Name="CurrentTermLayout" Padding="20" Spacing="15" IsVisible="False">
+                <Label 
+            Text="{Binding TermTitle}"
+            FontSize="Large"
+            FontAttributes="Bold"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+                <Label Text="{Binding StartDate}"/>
+                
+                <Label Text="{Binding EndDate}"/>
+            </StackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

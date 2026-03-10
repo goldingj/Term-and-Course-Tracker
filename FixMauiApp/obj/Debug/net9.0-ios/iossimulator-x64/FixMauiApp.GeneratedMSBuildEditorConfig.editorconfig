@@ -1,0 +1,91 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net9.0-ios
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = FixMauiApp
+build_property.ProjectDir = C:\Users\jgold\maui\FixMauiApp\FixMauiApp\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/jgold/maui/FixMauiApp/FixMauiApp/AddTermPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FixMauiApp.AddTermPage.xaml
+build_metadata.AdditionalFiles.TargetPath = AddTermPage.xaml
+build_metadata.AdditionalFiles.RelativePath = AddTermPage.xaml
+
+[C:/Users/jgold/maui/FixMauiApp/FixMauiApp/AllTermsPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FixMauiApp.AllTermsPage.xaml
+build_metadata.AdditionalFiles.TargetPath = AllTermsPage.xaml
+build_metadata.AdditionalFiles.RelativePath = AllTermsPage.xaml
+
+[C:/Users/jgold/maui/FixMauiApp/FixMauiApp/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FixMauiApp.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[C:/Users/jgold/maui/FixMauiApp/FixMauiApp/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FixMauiApp.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[C:/Users/jgold/maui/FixMauiApp/FixMauiApp/CurrentTermPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FixMauiApp.CurrentTermPage.xaml
+build_metadata.AdditionalFiles.TargetPath = CurrentTermPage.xaml
+build_metadata.AdditionalFiles.RelativePath = CurrentTermPage.xaml
+
+[C:/Users/jgold/maui/FixMauiApp/FixMauiApp/EditCoursePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FixMauiApp.EditCoursePage.xaml
+build_metadata.AdditionalFiles.TargetPath = EditCoursePage.xaml
+build_metadata.AdditionalFiles.RelativePath = EditCoursePage.xaml
+
+[C:/Users/jgold/maui/FixMauiApp/FixMauiApp/EditTermPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FixMauiApp.EditTermPage.xaml
+build_metadata.AdditionalFiles.TargetPath = EditTermPage.xaml
+build_metadata.AdditionalFiles.RelativePath = EditTermPage.xaml
+
+[C:/Users/jgold/maui/FixMauiApp/FixMauiApp/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FixMauiApp.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
+
+[C:/Users/jgold/maui/FixMauiApp/FixMauiApp/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FixMauiApp.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[C:/Users/jgold/maui/FixMauiApp/FixMauiApp/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FixMauiApp.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
+
+[C:/Users/jgold/maui/FixMauiApp/FixMauiApp/ViewCoursePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FixMauiApp.ViewCoursePage.xaml
+build_metadata.AdditionalFiles.TargetPath = ViewCoursePage.xaml
+build_metadata.AdditionalFiles.RelativePath = ViewCoursePage.xaml
+
+[C:/Users/jgold/maui/FixMauiApp/FixMauiApp/ViewTermPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = FixMauiApp.ViewTermPage.xaml
+build_metadata.AdditionalFiles.TargetPath = ViewTermPage.xaml
+build_metadata.AdditionalFiles.RelativePath = ViewTermPage.xaml

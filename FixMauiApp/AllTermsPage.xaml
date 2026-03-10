@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FixMauiApp.AllTermsPage"
+             Title="AllTermsPage">
+    <VerticalStackLayout>
+        <Label
+        x:Name="NoTermsMessage"
+            Text="You have no terms saved."
+            VerticalOptions="Center" 
+            HorizontalOptions="Center"
+            IsVisible="False"/>
+      
+
+        <CollectionView
+            x:Name="AllTermsCollectionView"
+            IsVisible="False"
+            SelectionMode="None">
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Border Margin="5" Padding="10">
+                        <VerticalStackLayout Spacing="5">
+                            <Label Text="{Binding TermTitle}" FontSize="Medium" FontAttributes="Bold"/>
+                            <Label Text="{Binding StartDate}" FontSize="Small" />
+                            <Label Text="{Binding EndDate}" FontSize="Small" />
+                        
+
+                        <HorizontalStackLayout Spacing="10">
+                            <Button Text="View"
+                                    Clicked="TermViewBtn_Clicked"
+                                    CommandParameter="{Binding .}"/>
+                            <Button Text="Edit"
+                                    Clicked="EditTermBtn_Clicked"
+                                    CommandParameter="{Binding .}"/>
+                        </HorizontalStackLayout>
+                        </VerticalStackLayout>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </VerticalStackLayout>
+</ContentPage>

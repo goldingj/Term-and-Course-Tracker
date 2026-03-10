@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="FixMauiApp.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:FixMauiApp"
+    Title="FixMauiApp">
+
+   
+
+    <Shell.TitleView>
+        <Grid>
+            <Label
+            Text="School Tracker"
+            FontSize="20"
+            HorizontalOptions="Center"
+            VerticalOptions="Center" />
+        </Grid>
+    </Shell.TitleView>
+
+    <TabBar>
+        <Tab Title="Current Term">
+            <ShellContent
+            Title="Current Term"
+            ContentTemplate="{DataTemplate local:MainPage}"
+            Route="MainPage"></ShellContent>
+        </Tab>
+        <Tab Title="All Terms">
+            <ShellContent
+            Title="All Terms"
+            ContentTemplate="{DataTemplate local:AllTermsPage}"
+            Route="AllTermsPage"></ShellContent>
+        </Tab>
+        <Tab Title="Add Term">
+            <ShellContent
+            Title="Add Term"
+            ContentTemplate="{DataTemplate local:AddTermPage}"
+            Route="AddTermPage"></ShellContent>
+        </Tab>
+    </TabBar>
+</Shell>
