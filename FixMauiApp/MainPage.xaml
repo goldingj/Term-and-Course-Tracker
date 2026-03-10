@@ -3,14 +3,41 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="FixMauiApp.MainPage">
 
+    <ScrollView>
+        <VerticalStackLayout>
+            <Label 
+                x:Name="NoTermMessage"
+                Text="You are not currently enrolled in a term"
+                FontAttributes="Bold"
+                VerticalOptions="Center" 
+                HorizontalOptions="Center"
+                IsVisible="False"/>
 
-    <Grid RowDefinitions="Auto" ColumnDefinitions="*,*">
-        <Button
-        Text="Add Term"
-            Grid.Column ="0">
-        </Button>
-        <Button Text="New Term"
-                Grid.Column="1">
-        </Button>
-    </Grid>
+            <StackLayout x:Name="CurrentTermLayout" Padding="20" Spacing="15" IsVisible="False">
+                <Label Text="Term Title" FontAttributes="Bold"/>
+                <Label x:Name="TermTitleLabel"/>
+                <Label Text="Start Date" FontAttributes="Bold"/>
+                <Label x:Name="StartDateLabel"/>
+                <Label Text="End Date" FontAttributes="Bold"/>
+                <Label x:Name="EndDateLabel"/>
+
+                <Label Text="Courses" FontAttributes="Bold" Margin="0,20,0,10"/>
+
+                <CollectionView x:Name="CoursesCollectionView">
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate>
+                            <Border Padding="10" Margin="5" StrokeThickness="1" StrokeShape="RoundRectangle 8">
+                                <HorizontalStackLayout Spacing="10">
+                                    <Label Text="{Binding CourseTitle}" VerticalOptions="Center"/>
+                                    <Button Text="View" Clicked="ViewCourseBtn_Clicked"/>
+                                    <Button Text="Edit" Clicked="EditCourseBtn_Clicked"/>
+                                </HorizontalStackLayout>
+                            </Border>
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+                </CollectionView>
+
+            </StackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
 </ContentPage>

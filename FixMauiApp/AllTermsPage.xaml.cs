@@ -12,9 +12,10 @@ public partial class AllTermsPage : ContentPage
 	protected override void OnAppearing()
 	{
 		base.OnAppearing();
+		AllTermsCollectionView.ItemsSource = null;
 		AllTermsCollectionView.ItemsSource = MainList.Terms;
 
-		if (MainList.Terms.Count == 0)
+        if (MainList.Terms.Count == 0)
 		{
 			NoTermsMessage.IsVisible = true;
 			AllTermsCollectionView.IsVisible = false;
