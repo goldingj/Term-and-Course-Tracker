@@ -31,6 +31,9 @@
             <Label Text="Notes"/>
             <Label Text="{Binding Notes}"/>
 
+            <Button Text="Share notes via email"
+                    Clicked="ShareNotesBtn_Clicked"/>
+
             <Label Text="Assessments"/>
 
             <CollectionView ItemsSource="{Binding Assessments}">

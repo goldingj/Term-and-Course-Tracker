@@ -10,7 +10,7 @@ namespace FixMauiApp.Models
     {
         public string AssessmentTitle { get; set; }
         public string AssessmentType { get; set; }
-        public DateTime StartDate { get; set; }
-        public DateTime EndDate { get; set; }
+        public DateTime StartDate { get; set; } = DateTime.Today;
+        public DateTime EndDate { get; set; } = DateTime.Today;
     }
 }
