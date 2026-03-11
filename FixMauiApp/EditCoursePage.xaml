@@ -74,6 +74,16 @@
                 </CollectionView.ItemTemplate>
             </CollectionView>
 
+            
+            <HorizontalStackLayout Spacing="10">
+                <Label Text="Notify of Start Date"/>
+                <Switch x:Name="StartDateNotify"
+                        IsToggled="{Binding StartDateNotification}"/>
+
+                <Label Text="Notify of End Date"/>
+                <Switch x:Name="EndDateNotify"
+                        IsToggled="{Binding EndDateNotification}"/>
+            </HorizontalStackLayout>
 
             <Button
             Text="Save Course"

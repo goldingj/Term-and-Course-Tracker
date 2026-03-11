@@ -28,9 +28,8 @@ public partial class AddTermPage : ContentPage
 		{
 			TermTitle = TermTitleEntry.Text,
 			StartDate = StartDatePicker.Date,
-			EndDate = EndDatePicker.Date,
-			
-		};
+			EndDate = EndDatePicker.Date
+        };
 
 		if(!string.IsNullOrWhiteSpace(CourseOneEntry.Text))
 			newTerm.Courses.Add(new Course {CourseTitle = CourseOneEntry.Text });

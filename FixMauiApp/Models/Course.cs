@@ -17,7 +17,11 @@ namespace FixMauiApp.Models
         public string InstructorPhone { get; set; }
         public string InstructorEmail { get; set; }
         public string Notes { get; set; }
-    
+
+        public bool StartDateNotification { get; set; }
+        public bool EndDateNotification { get; set; }
+
+
 
         public ObservableCollection<Assessment> Assessments { get; set; } = new ObservableCollection<Assessment>();
 
