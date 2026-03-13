@@ -80,6 +80,9 @@
                                         VerticalOptions="Center"/>
                                 <Switch IsToggled="{Binding NotificationsEnabled}"/>
 
+                                <Button Text="Delete Assessment"
+                                        Clicked="DeleteAssessmentBtn_Clicked"/>
+
                             </HorizontalStackLayout>
                         </Border>
                     </DataTemplate>

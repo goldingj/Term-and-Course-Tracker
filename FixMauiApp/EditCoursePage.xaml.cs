@@ -54,4 +54,20 @@ public partial class EditCoursePage : ContentPage
         }
             await Navigation.PopAsync();
     }
+
+	private async void DeleteAssessmentBtn_Clicked(object sender, EventArgs e)
+	{
+		var button = sender as Button;
+		var assessment = button.BindingContext as Assessment;
+
+        bool confirm = await DisplayAlert("Confirm Delete", "Are you sure you want to delete this course?", "Yes", "No");
+		
+		if (!confirm)
+		{
+			return;
+		}
+
+		CurrentCourse.Assessments.Remove(assessment);
+
+    }
 }
