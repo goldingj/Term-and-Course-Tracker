@@ -81,6 +81,8 @@
                                 <Switch IsToggled="{Binding NotificationsEnabled}"/>
 
                                 <Button Text="Delete Assessment"
+                                        BackgroundColor="Red"
+                                        TextColor="White"
                                         Clicked="DeleteAssessmentBtn_Clicked"/>
 
                             </HorizontalStackLayout>
