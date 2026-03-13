@@ -40,4 +40,20 @@ public partial class EditTermPage : ContentPage
 
         await Navigation.PushAsync(new EditCoursePage(course));
     }
+
+	private async void DeleteCourseBtn_Clicked(object sender, EventArgs e)
+	{
+		var button = sender as Button;
+		var course = button?.BindingContext as Course;
+		var term = BindingContext as Term;
+
+        var confirm = await DisplayAlert("Confirm Delete", $"Are you sure you want to delete the course '{course?.CourseTitle}'?", "Yes", "No");
+
+		if (!confirm)
+		{
+			return;
+		}
+
+		term.Courses.Remove(course);
+    }
 }

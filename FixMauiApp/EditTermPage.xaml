@@ -27,7 +27,12 @@
                             <Button Text="Edit"
                                         Clicked="EditCourseBtn_Clicked"/>
                             <Entry Text="{Binding CourseTitle}"/>
-                        </HorizontalStackLayout>
+                                <Button Text="Delete"
+                                        HorizontalOptions="End"
+                                    BackgroundColor="Red"
+                                    TextColor="White"
+                                    Clicked="DeleteCourseBtn_Clicked"/>
+                            </HorizontalStackLayout>
                     </Border>
                 </DataTemplate>
             </CollectionView.ItemTemplate>
