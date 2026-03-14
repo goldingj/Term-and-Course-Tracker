@@ -27,11 +27,19 @@ public partial class EditCoursePage : ContentPage
 
 	private async void SaveCourseBtn_Clicked(object sender, EventArgs e)
 	{
-		if (string.IsNullOrWhiteSpace(CurrentCourse.CourseTitle))
-		{
-			await DisplayAlert("Error", "Please enter a course title.", "OK");
-			return;
-		}
+		var course = BindingContext as Course;
+
+        if (string.IsNullOrWhiteSpace(course.CourseTitle) ||
+			string.IsNullOrWhiteSpace(course.Status) ||
+            string.IsNullOrWhiteSpace(course.InstructorName) ||
+			string.IsNullOrWhiteSpace(course.InstructorPhone) ||
+			string.IsNullOrWhiteSpace(course.InstructorEmail))
+        {
+			await DisplayAlert("Error", "Please fill in all required fields.", "OK");
+
+        }
+
+
 		if (CurrentCourse.EndDate < CurrentCourse.StartDate)
 		{
 			await DisplayAlert("Error", "End date cannot be before the start date.", "OK");

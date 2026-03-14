@@ -10,7 +10,20 @@ public partial class AddTermPage : ContentPage
 		InitializeComponent();
 	}
 
-	private async void SaveButton_Clicked(object sender, EventArgs e)
+	protected override void OnAppearing()
+	{
+		TermTitleEntry.Text = string.Empty;
+		StartDatePicker.Date = DateTime.Today;
+		EndDatePicker.Date = DateTime.Today;
+		CourseOneEntry.Text = string.Empty;
+		CourseTwoEntry.Text = string.Empty;
+		CourseThreeEntry.Text = string.Empty;
+		CourseFourEntry.Text = string.Empty;
+		CourseFiveEntry.Text = string.Empty;
+		CourseSixEntry.Text = string.Empty;
+    }
+
+    private async void SaveButton_Clicked(object sender, EventArgs e)
 	{
 		if (string.IsNullOrWhiteSpace(TermTitleEntry.Text))
 		{
