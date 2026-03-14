@@ -8,33 +8,50 @@
         <VerticalStackLayout Padding="20" Spacing="15">
             <Label 
             Text="{Binding CourseTitle}"
+                FontAttributes="Bold"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
 
-            <Label Text="{Binding CourseStatus}"/>
+            <Label Text="{Binding CourseStatus}"
+                   FontAttributes="Bold"
+                   FontSize="18"/>
 
-            <Label Text="Start Date"/>
-            <Label Text="{Binding StartDate}"/>
+            <Label Text="Start Date"
+                   FontAttributes="Bold"
+                   FontSize="18"/>
+            <Label Text="{Binding StartDate, StringFormat='{0:MM/dd/yyyy}'}"/>
 
-            <Label Text="End Date"/>
-            <Label Text="{Binding EndDate}"/>
+            <Label Text="End Date"
+                   FontAttributes="Bold"
+                   FontSize="18"/>
+            <Label Text="{Binding EndDate, StringFormat='{0:MM/dd/yyyy}'}"/>
 
-            <Label Text="Instructor Name"/>
+            <Label Text="Instructor Name"
+                   FontAttributes="Bold"
+                   FontSize="18"/>
             <Label Text="{Binding InstructorName}"/>
 
-            <Label Text="Instructor Email"/>
+            <Label Text="Instructor Email"
+                   FontAttributes="Bold"
+                   FontSize="18"/>
             <Label Text="{Binding InstructorEmail}"/>
 
-            <Label Text="Instructor Phone"/>
+            <Label Text="Instructor Phone"
+                   FontAttributes="Bold"
+                   FontSize="18"/>
             <Label Text="{Binding InstructorPhone}"/>
 
-            <Label Text="Notes"/>
+            <Label Text="Notes"
+                   FontAttributes="Bold"
+                   FontSize="18"/>
             <Label Text="{Binding Notes}"/>
 
             <Button Text="Share notes via email"
                     Clicked="ShareNotesBtn_Clicked"/>
 
-            <Label Text="Assessments"/>
+            <Label Text="Assessments"
+                   FontAttributes="Bold"
+                   FontSize="18"/>
 
             <CollectionView ItemsSource="{Binding Assessments}">
                 <CollectionView.ItemTemplate>
@@ -42,8 +59,8 @@
                         <HorizontalStackLayout>
                             <Label Text="{Binding AssessmentTitle}" FontSize="16"/>
                             <Label Text="{Binding AssessmentType}" FontSize="16"/>
-                            <Label Text="{Binding StartDate}" FontSize="16"/>
-                            <Label Text="{Binding EndDate}" FontSize="16"/>
+                            <Label Text="{Binding StartDate, StringFormat='{0:MM/dd/yyyy}'}" FontSize="16"/>
+                            <Label Text="{Binding EndDate, StringFormat='{0:MM/dd/yyyy}'}" FontSize="16"/>
                         </HorizontalStackLayout>
                     </DataTemplate>
                 </CollectionView.ItemTemplate>

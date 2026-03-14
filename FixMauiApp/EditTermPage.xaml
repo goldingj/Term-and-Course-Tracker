@@ -7,17 +7,25 @@
         <VerticalStackLayout Padding="20" Spacing="15">
         <Label 
             Text="Edit Term"
+            FontSize="18"
+            FontAttributes="Bold"
             VerticalOptions="Center" 
             HorizontalOptions="Center"/>
 
-        <Label Text="Term Title"/>
+        <Label Text="Term Title"
+               FontSize="18"
+               FontAttributes="Bold"/>
         <Entry 
             Text="{Binding TermTitle}"/>
 
-        <Label Text="Start Date"/>
-        <DatePicker Date="{Binding StartDate}"/>
-        <Label Text="End Date"/>
-        <DatePicker Date="{Binding EndDate}"/>
+        <Label Text="Start Date"
+               FontSize="18"
+               FontAttributes="Bold"/>
+        <DatePicker Date="{Binding StartDate, StringFormat='{0:MM/dd/yyyy}'}"/>
+        <Label Text="End Date"
+               FontSize="18"
+               FontAttributes="Bold"/>
+        <DatePicker Date="{Binding EndDate, StringFormat='{0:MM/dd/yyyy}'}"/>
 
         <CollectionView ItemsSource="{Binding Courses}">
             <CollectionView.ItemTemplate>

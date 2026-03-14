@@ -11,6 +11,7 @@
                 FontAttributes="Bold"
                 VerticalOptions="Center" 
                 HorizontalOptions="Center"
+                Margin="0,100,0,0"
                 IsVisible="False"/>
 
             <StackLayout x:Name="CurrentTermLayout" Padding="20" Spacing="15" IsVisible="False">

@@ -6,48 +6,57 @@
     <ScrollView>
         <VerticalStackLayout Padding="20" Spacing="20">
             <Label 
-                Text="Term Title" />
+                Text="Term Title"
+                FontAttributes="Bold"/>
             <Entry
                 x:Name="TermTitleEntry"
                 Placeholder="Enter term title"/>
             
             <Label 
-                Text="Start Date" />
+                Text="Start Date"
+                FontAttributes="Bold"/>
             <DatePicker
                 x:Name="StartDatePicker"/>
             
             <Label 
-                Text="End Date" />
+                Text="End Date" 
+                FontAttributes="Bold"/>
             <DatePicker
                 x:Name="EndDatePicker"/>
             
             <Label
-                Text="Course One"/>
+                Text="Course One"
+                FontAttributes="Bold"/>
             <Entry
                 x:Name="CourseOneEntry"/>
 
             <Label
-                Text="Course Two"/>
+                Text="Course Two"
+                FontAttributes="Bold"/>
             <Entry
                 x:Name="CourseTwoEntry"/>
             
             <Label
-                Text="Course Three"/>
+                Text="Course Three"
+                FontAttributes="Bold"/>
             <Entry
                 x:Name="CourseThreeEntry"/>
 
             <Label
-                Text="Course Four"/>
+                Text="Course Four"
+                FontAttributes="Bold"/>
             <Entry
                 x:Name="CourseFourEntry"/>
 
             <Label
-                Text="Course Five"/>
+                Text="Course Five"
+                FontAttributes="Bold"/>
             <Entry
                 x:Name="CourseFiveEntry"/>
 
             <Label
-                Text="Course Six"/>
+                Text="Course Six"
+                FontAttributes="Bold"/>
             <Entry
                 x:Name="CourseSixEntry"/>
 

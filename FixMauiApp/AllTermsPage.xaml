@@ -22,8 +22,8 @@
                     <Border Margin="5" Padding="10">
                         <VerticalStackLayout Spacing="5">
                             <Label Text="{Binding TermTitle}" FontSize="Medium" FontAttributes="Bold"/>
-                            <Label Text="{Binding StartDate}" FontSize="Small" />
-                            <Label Text="{Binding EndDate}" FontSize="Small" />
+                            <Label Text="{Binding StartDate, StringFormat='Start: {0:MM/dd/yyyy}'}" FontSize="Small"/>
+                            <Label Text="{Binding EndDate, StringFormat='End: {0:MM/dd/yyyy}'}" FontSize="Small"/>
                         
 
                         <HorizontalStackLayout Spacing="10">

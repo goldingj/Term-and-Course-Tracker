@@ -70,4 +70,36 @@ public partial class EditCoursePage : ContentPage
 		CurrentCourse.Assessments.Remove(assessment);
 
     }
+
+	private async void AddObjAssessmentBtn_Clicked(object sender, EventArgs e)
+	{
+		if(CurrentCourse.Assessments.Any(a=>a.AssessmentType == "Objective"))
+		{
+			await DisplayAlert("Error", "There is already an objective assessment for this course", "OK");
+			return;
+        }
+
+        CurrentCourse.Assessments.Add(new Assessment
+		{
+			AssessmentType = "Objective",
+			StartDate = DateTime.Today,
+			EndDate = DateTime.Today
+		});
+    }
+
+	private async void AddPerfAssessmentBtn_Clicked(object sender, EventArgs e)
+	{
+        if (CurrentCourse.Assessments.Any(a => a.AssessmentType == "Performance"))
+        {
+            await DisplayAlert("Error", "There is already a performance assessment for this course", "OK");
+            return;
+        }
+
+        CurrentCourse.Assessments.Add(new Assessment
+		{
+			AssessmentType = "Performance",
+			StartDate = DateTime.Today,
+			EndDate = DateTime.Today
+		});
+    }
 }

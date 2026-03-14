@@ -4,7 +4,7 @@
              x:Class="FixMauiApp.ViewTermPage"
              Title="ViewTermPage">
     <ScrollView>
-        <VerticalStackLayout>
+        <VerticalStackLayout Spacing="10" Margin="15,0,0,0">
         <Label
             Text="{Binding TermTitle}"
             FontSize="Large"
@@ -12,14 +12,19 @@
             Margin="10"/>
 
         <Label
-            Text="Start Date: "/>
+            Text="Start Date: "
+            FontSize="18"
+            FontAttributes="Bold"/>
         <Label
-            Text="{Binding StartDate}"/>
+            Text="{Binding StartDate, StringFormat='{0:MM/dd/yyyy}'}"/>
 
         <Label
-            Text="End Date: "/>
+            Text="End Date: "
+            FontSize="18"
+            FontAttributes="Bold"/>
             <Label
-            Text="{Binding EndDate}"/>
+            Text="{Binding EndDate, StringFormat='{0:MM/dd/yyyy}'}"
+                Margin="0,0,0,50"/>
 
         <Label
              Text="Courses"
@@ -30,7 +35,7 @@
                 <CollectionView.ItemTemplate>
                     <DataTemplate>
                         <HorizontalStackLayout>
-                            <Label Text="{Binding CourseTitle}" FontSize="16"/>
+                            <Label Text="{Binding CourseTitle}" FontSize="20" Margin="0,0,20,0"/>
                             <Button Text="View"
                                     Clicked="ViewCourseBtn_Clicked"/>
                         </HorizontalStackLayout>

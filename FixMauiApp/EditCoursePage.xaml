@@ -9,16 +9,21 @@
             <Label 
             Text="Edit Course"
             FontSize="20"
+            FontAttributes="Bold"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
 
-            <Label Text="Course Title"/>
+            <Label Text="Course Title"
+                   FontSize="18"
+                   FontAttributes="Bold"/>
             <Entry 
             Text="{Binding CourseTitle}"/>
 
             <Picker
             x:Name="CourseStatus"
             Title="Course Status"
+            FontSize="18"
+            FontAttributes="Bold"
             SelectedItem="{Binding CourseStatus}">
                 <Picker.ItemsSource>
                     <x:Array Type="{x:Type x:String}">
@@ -31,37 +36,59 @@
             </Picker>
 
             
-            <Label Text="Start Date"/>
-            <DatePicker Date="{Binding StartDate}"/>
+            <Label Text="Start Date"
+                   FontSize="18"
+                   FontAttributes="Bold"/>
+            <DatePicker Date="{Binding StartDate, StringFormat='{0:MM/dd/yyyy}'}"/>
             <Label Text="Notify of Start Date"/>
             <Switch x:Name="StartDateNotify"
                     IsToggled="{Binding StartDateNotification}"/>
 
-            <Label Text="End Date"/>
+            <Label Text="End Date"
+                   FontSize="18"
+                   FontAttributes="Bold"/>
             <DatePicker Date="{Binding EndDate}"/>
             <Label Text="Notify of End Date"/>
             <Switch x:Name="EndDateNotify"
                     IsToggled="{Binding EndDateNotification}"/>
 
-            <Label Text="Instructor Name"/>
+            <Label Text="Instructor Name"
+                   FontSize="18"
+                   FontAttributes="Bold"/>
         <Entry 
             Text="{Binding InstructorName}"/>
 
-        <Label Text="Instructor Email"/>
+        <Label Text="Instructor Email"
+               FontSize="18"
+               FontAttributes="Bold"/>
         <Entry 
             Text="{Binding InstructorEmail}"/>
 
-        <Label Text="Instructor Phone"/>
+        <Label Text="Instructor Phone"
+               FontSize="18"
+               FontAttributes="Bold"/>
         <Entry 
             Text="{Binding InstructorPhone}"/>
             
 
-        <Label Text="Notes"/>
+        <Label Text="Notes"
+               FontSize="18"
+               FontAttributes="Bold"/>
         <Editor 
             Text="{Binding Notes}"
             AutoSize="TextChanges"/>
 
-            <Label Text="Assessments"/>
+            <Label Text="Assessments"
+                   FontSize="18"
+                   FontAttributes="Bold"/>
+            
+            <HorizontalStackLayout Spacing="10">
+                <Button Text="Add Objective Assessment"
+                        Clicked="AddObjAssessmentBtn_Clicked"/>
+                <Button Text="Add Performance Assessment"
+                        Clicked="AddPerfAssessmentBtn_Clicked"/>
+            </HorizontalStackLayout>
+            
             <CollectionView ItemsSource="{Binding Assessments}">
                 <CollectionView.ItemTemplate>
                     <DataTemplate>
