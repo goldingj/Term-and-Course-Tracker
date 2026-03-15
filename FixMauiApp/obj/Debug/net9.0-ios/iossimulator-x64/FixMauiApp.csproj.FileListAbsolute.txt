@@ -251,7 +251,6 @@ C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-ios\iossimulator-x64\
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-ios\iossimulator-x64\libxamarin-dotnet-nativeaot.a
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-ios\iossimulator-x64\libxamarin-dotnet.a
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-ios\iossimulator-x64\libxamarin-dotnet.dylib
-C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-ios\iossimulator-x64\build-signature\signature
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-ios\iossimulator-x64\FixMauiApp.csproj.AssemblyReference.cache
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-ios\iossimulator-x64\mauiimage.inputs
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-ios\iossimulator-x64\mauifont.inputs
@@ -306,3 +305,4 @@ C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-ios\iossimulator-x64\
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-ios\iossimulator-x64\FixMauiApp.pdb
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-ios\iossimulator-x64\FixMauiApp.genruntimeconfig.cache
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-ios\iossimulator-x64\ref\FixMauiApp.dll
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-ios\iossimulator-x64\FixMauiApp.sourcelink.json

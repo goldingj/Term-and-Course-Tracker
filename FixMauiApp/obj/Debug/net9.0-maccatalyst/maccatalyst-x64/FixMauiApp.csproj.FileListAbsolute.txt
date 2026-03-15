@@ -294,3 +294,4 @@ C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-maccatalyst\maccataly
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\FixMauiApp.pdb
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\FixMauiApp.genruntimeconfig.cache
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\ref\FixMauiApp.dll
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\FixMauiApp.sourcelink.json
