@@ -38,8 +38,12 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -48,7 +52,7 @@
               "RelativeDocumentMoniker": "FixMauiApp\\App.xaml.cs",
               "ToolTip": "C:\\Users\\jgold\\maui\\FixMauiApp\\FixMauiApp\\App.xaml.cs",
               "RelativeToolTip": "FixMauiApp\\App.xaml.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAYwCMAAAAzAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAA1wCMAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-15T04:03:01.819Z",
               "EditorCaption": ""
@@ -74,7 +78,7 @@
               "RelativeDocumentMoniker": "FixMauiApp\\EditTermPage.xaml",
               "ToolTip": "C:\\Users\\jgold\\maui\\FixMauiApp\\FixMauiApp\\EditTermPage.xaml",
               "RelativeToolTip": "FixMauiApp\\EditTermPage.xaml",
-              "ViewState": "AgIAABsAAAAAAAAAAAAAACgAAAA1AAAAAAAAAA==",
+              "ViewState": "AgIAABgAAAAAAAAAAIBJwCgAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-03-15T03:41:33.915Z",
               "EditorCaption": ""
@@ -87,7 +91,7 @@
               "RelativeDocumentMoniker": "FixMauiApp\\ViewTermPage.xaml",
               "ToolTip": "C:\\Users\\jgold\\maui\\FixMauiApp\\FixMauiApp\\ViewTermPage.xaml",
               "RelativeToolTip": "FixMauiApp\\ViewTermPage.xaml",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAAAC4AAAAuAAAAAAAAAA==",
+              "ViewState": "AgIAABwAAAAAAAAAAABBwC4AAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-03-15T03:40:50.493Z",
               "EditorCaption": ""
@@ -126,7 +130,7 @@
               "RelativeDocumentMoniker": "FixMauiApp\\EditCoursePage.xaml",
               "ToolTip": "C:\\Users\\jgold\\maui\\FixMauiApp\\FixMauiApp\\EditCoursePage.xaml",
               "RelativeToolTip": "FixMauiApp\\EditCoursePage.xaml",
-              "ViewState": "AgIAAF0AAAAAAAAAAAAAAGgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAFoAAAAAAAAAAIBJwGgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-03-15T02:12:24.684Z",
               "EditorCaption": ""
