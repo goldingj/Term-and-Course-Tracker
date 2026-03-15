@@ -54,6 +54,10 @@ namespace FixMauiApp
                     AssessmentType = "Performance"
                 };
 
+                term.Courses[0].Assessments.Add(objAssessment);
+                term.Courses[0].Assessments.Add(perfAssessment);
+
+
                 MainList.Terms.Add(term);
             }
         }

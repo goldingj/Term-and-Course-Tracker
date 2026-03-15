@@ -35,9 +35,13 @@
                 <CollectionView.ItemTemplate>
                     <DataTemplate>
                         <HorizontalStackLayout>
-                            <Label Text="{Binding CourseTitle}" FontSize="20" Margin="0,0,20,0"/>
-                            <Button Text="View"
+                            <Border Padding="10" Margin="5" StrokeThickness="1" StrokeShape="RoundRectangle 8">
+                                <HorizontalStackLayout Spacing="10">
+                                    <Label Text="{Binding CourseTitle}" FontSize="20"/>
+                                    <Button Text="View"
                                     Clicked="ViewCourseBtn_Clicked"/>
+                                </HorizontalStackLayout>
+                            </Border>
                         </HorizontalStackLayout>
                     </DataTemplate>
                 </CollectionView.ItemTemplate>

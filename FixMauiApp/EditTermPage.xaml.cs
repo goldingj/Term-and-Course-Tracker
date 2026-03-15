@@ -56,4 +56,26 @@ public partial class EditTermPage : ContentPage
 
 		term.Courses.Remove(course);
     }
+
+	private async void AddCourseBtn_Clicked(object sender, EventArgs e)
+	{
+		var term = BindingContext as Term;
+
+		if(term.Courses.Count >= 6)
+		{
+			await DisplayAlert("Error", "A term can not have more than 6 courses.", "OK");
+			return;
+        }
+
+        var newCourse = new Course
+		{
+			CourseTitle = "",
+			StartDate = DateTime.Now,
+			EndDate = DateTime.Now,
+			Status = "Planned"
+		};
+
+		term.Courses.Add(newCourse);
+		await Navigation.PushAsync(new EditCoursePage(newCourse));
+    }
 }

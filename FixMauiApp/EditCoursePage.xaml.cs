@@ -1,4 +1,5 @@
 using FixMauiApp.Models;
+using System.Net.Mail;
 
 namespace FixMauiApp;
 
@@ -25,7 +26,20 @@ public partial class EditCoursePage : ContentPage
         }
     }
 
-	private async void SaveCourseBtn_Clicked(object sender, EventArgs e)
+	private bool IsValidEmail(string email)
+	{
+		try
+		{
+			var addr = new MailAddress(email);
+			return addr.Address == email;
+		}
+		catch
+		{
+			return false;
+		}
+    }
+
+    private async void SaveCourseBtn_Clicked(object sender, EventArgs e)
 	{
 		var course = BindingContext as Course;
 
@@ -39,8 +53,14 @@ public partial class EditCoursePage : ContentPage
 
         }
 
+		if (!IsValidEmail(course.InstructorEmail))
+		{
+			await DisplayAlert("Error", "Please enter a valid email address.", "OK");
+			return;
+        }
 
-		if (CurrentCourse.EndDate < CurrentCourse.StartDate)
+
+            if (CurrentCourse.EndDate < CurrentCourse.StartDate)
 		{
 			await DisplayAlert("Error", "End date cannot be before the start date.", "OK");
 			return;

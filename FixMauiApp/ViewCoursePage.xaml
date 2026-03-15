@@ -41,13 +41,7 @@
                    FontSize="18"/>
             <Label Text="{Binding InstructorPhone}"/>
 
-            <Label Text="Notes"
-                   FontAttributes="Bold"
-                   FontSize="18"/>
-            <Label Text="{Binding Notes}"/>
-
-            <Button Text="Share notes via email"
-                    Clicked="ShareNotesBtn_Clicked"/>
+           
 
             <Label Text="Assessments"
                    FontAttributes="Bold"
@@ -57,14 +51,23 @@
                 <CollectionView.ItemTemplate>
                     <DataTemplate>
                         <HorizontalStackLayout>
-                            <Label Text="{Binding AssessmentTitle}" FontSize="16"/>
-                            <Label Text="{Binding AssessmentType}" FontSize="16"/>
-                            <Label Text="{Binding StartDate, StringFormat='{0:MM/dd/yyyy}'}" FontSize="16"/>
+                            <Label Text="{Binding AssessmentType}" FontSize="20" FontAttributes="Bold" Margin="0,0,20,0"/>
+                            <Label Text="{Binding AssessmentTitle}" FontSize="18" Margin="0,0,20,0"/>
+                            <Label Text="{Binding StartDate, StringFormat='{0:MM/dd/yyyy}'}" FontSize="16" Margin="0,0,20,0"/>
                             <Label Text="{Binding EndDate, StringFormat='{0:MM/dd/yyyy}'}" FontSize="16"/>
                         </HorizontalStackLayout>
                     </DataTemplate>
                 </CollectionView.ItemTemplate>
             </CollectionView>
+
+            <Label Text="Notes"
+        FontAttributes="Bold"
+        FontSize="18"/>
+            <Label Text="{Binding Notes}"/>
+
+            <Button Text="Share notes via email"
+         Clicked="ShareNotesBtn_Clicked"/>
+            
         </VerticalStackLayout>
     </ScrollView>
 </ContentPage>

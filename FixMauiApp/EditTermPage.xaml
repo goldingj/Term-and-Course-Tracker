@@ -34,7 +34,7 @@
                         <HorizontalStackLayout Spacing="10">
                             <Button Text="Edit"
                                         Clicked="EditCourseBtn_Clicked"/>
-                            <Entry Text="{Binding CourseTitle}"/>
+                            <Label Text="{Binding CourseTitle}"/>
                                 <Button Text="Delete"
                                         HorizontalOptions="End"
                                     BackgroundColor="Red"
@@ -46,7 +46,11 @@
             </CollectionView.ItemTemplate>
         </CollectionView>
 
-        <Button
+            <Button
+            Text="Add Course"
+            Clicked="AddCourseBtn_Clicked"/>
+
+            <Button
             Text="Save Changes"
             Clicked="SaveChangesBtn_Clicked"/>
 
