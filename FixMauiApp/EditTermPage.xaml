@@ -30,7 +30,7 @@
         <CollectionView ItemsSource="{Binding Courses}">
             <CollectionView.ItemTemplate>
                 <DataTemplate>
-                    <Border Padding="10" Margin="5" StrokeThickness="1" StrokeShape="RoundRectangle 8" >
+                    <Border Padding ="5" StrokeThickness="1" StrokeShape="RoundRectangle 8" >
                         <HorizontalStackLayout Spacing="10">
                             <Button Text="Edit"
                                         Clicked="EditCourseBtn_Clicked"/>

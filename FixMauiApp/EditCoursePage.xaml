@@ -92,7 +92,7 @@
             <CollectionView ItemsSource="{Binding Assessments}">
                 <CollectionView.ItemTemplate>
                     <DataTemplate>
-                        <Border Padding="10" Margin="5" StrokeThickness="1" StrokeShape="RoundRectangle 8" >
+                        <Border Margin="5" StrokeThickness="1" StrokeShape="RoundRectangle 8" >
                             <HorizontalStackLayout Spacing="10">
                                 <Label Text="{Binding AssessmentType}"/>
                                 <Entry Text="{Binding AssessmentTitle}"/>
@@ -103,9 +103,13 @@
                                 <Label Text="End Date"/>
                                 <DatePicker Date="{Binding EndDate}"/>
 
-                                <Label Text="Enable Notifications?"
+                                <Label Text="Notify on start date?"
                                         VerticalOptions="Center"/>
-                                <Switch IsToggled="{Binding NotificationsEnabled}"/>
+                                <Switch IsToggled="{Binding StartDateNotification}"/>
+
+                                <Label Text="Notify on end date?"
+                                        VerticalOptions="Center"/>
+                                <Switch IsToggled="{Binding EndDateNotification}"/>
 
                                 <Button Text="Delete Assessment"
                                         BackgroundColor="Red"

@@ -37,7 +37,7 @@
                         <HorizontalStackLayout>
                             <Border Padding="10" Margin="5" StrokeThickness="1" StrokeShape="RoundRectangle 8">
                                 <HorizontalStackLayout Spacing="10">
-                                    <Label Text="{Binding CourseTitle}" FontSize="20"/>
+                                    <Label Text="{Binding CourseTitle}" FontSize="16"/>
                                     <Button Text="View"
                                     Clicked="ViewCourseBtn_Clicked"/>
                                 </HorizontalStackLayout>

@@ -18,8 +18,8 @@ namespace FixMauiApp.Models
         public string InstructorEmail { get; set; }
         public string Notes { get; set; }
 
-        public bool StartDateNotification { get; set; }
-        public bool EndDateNotification { get; set; }
+        public bool StartDateNotification { get; set; }= false;
+        public bool EndDateNotification { get; set; }= false;
 
 
 

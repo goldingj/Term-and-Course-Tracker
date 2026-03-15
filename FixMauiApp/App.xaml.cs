@@ -29,7 +29,7 @@ namespace FixMauiApp
 
                 term.Courses.Add(new Course
                 {
-                    CourseTitle = "Mobile Application Development - C#",
+                    CourseTitle = "Mobile Application Development",
                     StartDate = DateTime.Now,
                     EndDate = DateTime.Now.AddMonths(3),
                     Status = "In Progress",

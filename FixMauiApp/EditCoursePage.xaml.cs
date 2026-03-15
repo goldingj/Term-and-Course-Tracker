@@ -1,5 +1,6 @@
 using FixMauiApp.Models;
 using System.Net.Mail;
+using Plugin.LocalNotification;
 
 namespace FixMauiApp;
 
@@ -80,6 +81,32 @@ public partial class EditCoursePage : ContentPage
 				return;
             }
         }
+
+		var startDate= CurrentCourse.StartDate.AddMinutes(1);
+		var endDate = CurrentCourse.EndDate.AddMinutes(2);
+
+        if (CurrentCourse.StartDateNotification && CurrentCourse.StartDate > DateTime.Now)
+		{
+			await ShowNotification("Course Starting Soon", $"{CurrentCourse.CourseTitle} starts on {CurrentCourse.StartDate:d}.", CurrentCourse.StartDate.AddDays(-1));
+        }
+
+		if (CurrentCourse.EndDateNotification && CurrentCourse.EndDate > DateTime.Now)
+		{
+			await ShowNotification("Course Ending Soon", $"{CurrentCourse.CourseTitle} ends on {CurrentCourse.EndDate:d}.", CurrentCourse.EndDate.AddDays(-1));
+        }
+
+		foreach (var assessment in CurrentCourse.Assessments)
+		{
+			if (assessment.StartDateNotification && assessment.StartDate > DateTime.Now)
+			{
+				await ShowNotification("Assessment Starting Soon", $"{assessment.AssessmentTitle} starts on {assessment.StartDate:d}.", assessment.StartDate.AddDays(-1));
+            }
+
+			if (assessment.EndDateNotification && assessment.EndDate > DateTime.Now)
+			{
+				await ShowNotification("Assessment Ending Soon", $"{assessment.AssessmentTitle} ends on {assessment.EndDate:d}.", assessment.EndDate.AddDays(-1));
+            }
+        }
             await Navigation.PopAsync();
     }
 
@@ -129,5 +156,19 @@ public partial class EditCoursePage : ContentPage
 			StartDate = DateTime.Today,
 			EndDate = DateTime.Today
 		});
+    }
+
+	private async Task ShowNotification(string title, string message, DateTime date)
+	{
+		var request = new NotificationRequest
+		{
+			Title = title,
+			Description = message,
+			Schedule =
+			{
+				NotifyTime = date
+			}
+		};
+		await LocalNotificationCenter.Current.Show(request);
     }
 }
