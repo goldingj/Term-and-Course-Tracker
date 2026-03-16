@@ -82,7 +82,7 @@
                    FontSize="18"
                    FontAttributes="Bold"/>
             
-            <HorizontalStackLayout Spacing="10">
+            
                 <Button Text="Add Objective Assessment"
                         Clicked="AddObjAssessmentBtn_Clicked"/>
                 <Button Text="Delete Objective Assessment"
@@ -95,7 +95,7 @@
                         BackgroundColor="Red"
                         TextColor="White"
                         Clicked="DeletePerfAssessmentBtn_Clicked"/>
-            </HorizontalStackLayout>
+            
             
             <CollectionView x:Name="AssessmentsCollection">
                 <CollectionView.ItemTemplate>
@@ -118,10 +118,7 @@
                                 <Label Text="Notify on end date?"
                                         VerticalOptions="Center"/>
                                 <Switch IsToggled="{Binding EndDateNotification}"/>
-
-
                                 
-
                             </HorizontalStackLayout>
                             
                         </Border>

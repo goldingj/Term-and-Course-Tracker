@@ -3,20 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\jgold\\maui\\FixMauiApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E8AFA963-BF86-4BEC-9005-ECB9D7E02A21}|FixMauiApp\\FixMauiApp.csproj|c:\\users\\jgold\\maui\\fixmauiapp\\fixmauiapp\\edittermpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E8AFA963-BF86-4BEC-9005-ECB9D7E02A21}|FixMauiApp\\FixMauiApp.csproj|solutionrelative:fixmauiapp\\edittermpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E8AFA963-BF86-4BEC-9005-ECB9D7E02A21}|FixMauiApp\\FixMauiApp.csproj|c:\\users\\jgold\\maui\\fixmauiapp\\fixmauiapp\\editcoursepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E8AFA963-BF86-4BEC-9005-ECB9D7E02A21}|FixMauiApp\\FixMauiApp.csproj|solutionrelative:fixmauiapp\\editcoursepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E8AFA963-BF86-4BEC-9005-ECB9D7E02A21}|FixMauiApp\\FixMauiApp.csproj|c:\\users\\jgold\\maui\\fixmauiapp\\fixmauiapp\\viewtermpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E8AFA963-BF86-4BEC-9005-ECB9D7E02A21}|FixMauiApp\\FixMauiApp.csproj|solutionrelative:fixmauiapp\\viewtermpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E8AFA963-BF86-4BEC-9005-ECB9D7E02A21}|FixMauiApp\\FixMauiApp.csproj|c:\\users\\jgold\\maui\\fixmauiapp\\fixmauiapp\\edittermpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{E8AFA963-BF86-4BEC-9005-ECB9D7E02A21}|FixMauiApp\\FixMauiApp.csproj|solutionrelative:fixmauiapp\\edittermpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E8AFA963-BF86-4BEC-9005-ECB9D7E02A21}|FixMauiApp\\FixMauiApp.csproj|c:\\users\\jgold\\maui\\fixmauiapp\\fixmauiapp\\viewtermpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{E8AFA963-BF86-4BEC-9005-ECB9D7E02A21}|FixMauiApp\\FixMauiApp.csproj|solutionrelative:fixmauiapp\\viewtermpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,8 +18,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EditCoursePage.xaml",
+              "DocumentMoniker": "C:\\Users\\jgold\\maui\\FixMauiApp\\FixMauiApp\\EditCoursePage.xaml",
+              "RelativeDocumentMoniker": "FixMauiApp\\EditCoursePage.xaml",
+              "ToolTip": "C:\\Users\\jgold\\maui\\FixMauiApp\\FixMauiApp\\EditCoursePage.xaml",
+              "RelativeToolTip": "FixMauiApp\\EditCoursePage.xaml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAGEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-16T07:34:09.779Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
@@ -39,45 +44,6 @@
               "ViewState": "AgIAABUAAAAAAAAAAAAYwB8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-16T07:24:59.913Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ViewTermPage.xaml",
-              "DocumentMoniker": "C:\\Users\\jgold\\maui\\FixMauiApp\\FixMauiApp\\ViewTermPage.xaml",
-              "RelativeDocumentMoniker": "FixMauiApp\\ViewTermPage.xaml",
-              "ToolTip": "C:\\Users\\jgold\\maui\\FixMauiApp\\FixMauiApp\\ViewTermPage.xaml",
-              "RelativeToolTip": "FixMauiApp\\ViewTermPage.xaml",
-              "ViewState": "AgIAACMAAAAAAAAAAAAAADEAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-16T07:24:29.139Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "EditTermPage.xaml",
-              "DocumentMoniker": "C:\\Users\\jgold\\maui\\FixMauiApp\\FixMauiApp\\EditTermPage.xaml",
-              "RelativeDocumentMoniker": "FixMauiApp\\EditTermPage.xaml",
-              "ToolTip": "C:\\Users\\jgold\\maui\\FixMauiApp\\FixMauiApp\\EditTermPage.xaml",
-              "RelativeToolTip": "FixMauiApp\\EditTermPage.xaml",
-              "ViewState": "AgIAACcAAAAAAAAAAAAAADsAAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-16T07:17:30.474Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "EditTermPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\jgold\\maui\\FixMauiApp\\FixMauiApp\\EditTermPage.xaml.cs",
-              "RelativeDocumentMoniker": "FixMauiApp\\EditTermPage.xaml.cs",
-              "ToolTip": "C:\\Users\\jgold\\maui\\FixMauiApp\\FixMauiApp\\EditTermPage.xaml.cs",
-              "RelativeToolTip": "FixMauiApp\\EditTermPage.xaml.cs",
-              "ViewState": "AgIAAE8AAAAAAAAAAAAuwGYAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-16T04:23:56.972Z",
               "EditorCaption": ""
             }
           ]
