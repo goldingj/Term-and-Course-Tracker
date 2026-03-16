@@ -1,6 +1,8 @@
 using FixMauiApp.Models;
 using System.Net.Mail;
 using Plugin.LocalNotification;
+using SQLite;
+using FixMauiApp.Logic;
 
 namespace FixMauiApp;
 
@@ -12,22 +14,16 @@ public partial class EditCoursePage : ContentPage
 		InitializeComponent();
 		CurrentCourse = course;
 		BindingContext = CurrentCourse;
-
-		if (CurrentCourse.Assessments.Count == 0)
-		{
-			course.Assessments.Add(new Assessment
-			{
-				AssessmentType= "Objective"
-            });
-
-			course.Assessments.Add(new Assessment
-			{
-				AssessmentType = "Performance"
-			});
-        }
+        
     }
 
-	private bool IsValidEmail(string email)
+	protected override async void OnAppearing()
+	{
+		base.OnAppearing();
+		AssessmentsCollection.ItemsSource = await DataBase.GetAssessments(CurrentCourse.CourseID);
+    }
+
+    private bool IsValidEmail(string email)
 	{
 		try
 		{
@@ -67,7 +63,9 @@ public partial class EditCoursePage : ContentPage
 			return;
 		}
 
-		foreach (var assessment in CurrentCourse.Assessments)
+			var assessments = await DataBase.GetAssessments(CurrentCourse.CourseID);
+
+        foreach (var assessment in assessments)
 		{
 			if (assessment.StartDate < CurrentCourse.StartDate || assessment.EndDate > CurrentCourse.EndDate)
 			{
@@ -82,8 +80,6 @@ public partial class EditCoursePage : ContentPage
             }
         }
 
-		var startDate= CurrentCourse.StartDate.AddMinutes(1);
-		var endDate = CurrentCourse.EndDate.AddMinutes(2);
 
         if (CurrentCourse.StartDateNotification && CurrentCourse.StartDate > DateTime.Now)
 		{
@@ -95,7 +91,9 @@ public partial class EditCoursePage : ContentPage
 			await ShowNotification("Course Ending Soon", $"{CurrentCourse.CourseTitle} ends on {CurrentCourse.EndDate:d}.", CurrentCourse.EndDate.AddDays(-1));
         }
 
-		foreach (var assessment in CurrentCourse.Assessments)
+		
+
+        foreach (var assessment in assessments)
 		{
 			if (assessment.StartDateNotification && assessment.StartDate > DateTime.Now)
 			{
@@ -107,7 +105,8 @@ public partial class EditCoursePage : ContentPage
 				await ShowNotification("Assessment Ending Soon", $"{assessment.AssessmentTitle} ends on {assessment.EndDate:d}.", assessment.EndDate.AddDays(-1));
             }
         }
-            await Navigation.PopAsync();
+		await DataBase.UpdateCourse(course);
+        await Navigation.PopAsync();
     }
 
 	private async void DeleteAssessmentBtn_Clicked(object sender, EventArgs e)
@@ -122,40 +121,53 @@ public partial class EditCoursePage : ContentPage
 			return;
 		}
 
-		CurrentCourse.Assessments.Remove(assessment);
+		await DataBase.DeleteAssessment(assessment);
+		AssessmentsCollection.ItemsSource = await DataBase.GetAssessments(CurrentCourse.CourseID);
 
     }
 
 	private async void AddObjAssessmentBtn_Clicked(object sender, EventArgs e)
 	{
-		if(CurrentCourse.Assessments.Any(a=>a.AssessmentType == "Objective"))
+		var assessments = await DataBase.GetAssessments(CurrentCourse.CourseID);
+
+        if (assessments.Any(a=>a.AssessmentType == "Objective"))
 		{
 			await DisplayAlert("Error", "There is already an objective assessment for this course", "OK");
 			return;
         }
 
-        CurrentCourse.Assessments.Add(new Assessment
+        var newObjAssessment = new Assessment
 		{
-			AssessmentType = "Objective",
+			CourseId = CurrentCourse.CourseID,
+            AssessmentType = "Objective",
 			StartDate = DateTime.Today,
 			EndDate = DateTime.Today
-		});
+		};
+
+		await DataBase.AddAssessment(newObjAssessment);
+		AssessmentsCollection.ItemsSource = await DataBase.GetAssessments(CurrentCourse.CourseID);
     }
 
 	private async void AddPerfAssessmentBtn_Clicked(object sender, EventArgs e)
 	{
-        if (CurrentCourse.Assessments.Any(a => a.AssessmentType == "Performance"))
+		var assessments = await DataBase.GetAssessments(CurrentCourse.CourseID);
+
+        if (assessments.Any(a => a.AssessmentType == "Performance"))
         {
             await DisplayAlert("Error", "There is already a performance assessment for this course", "OK");
             return;
         }
 
-        CurrentCourse.Assessments.Add(new Assessment
+        var newPerfAssessment = new Assessment
 		{
-			AssessmentType = "Performance",
+			CourseId = CurrentCourse.CourseID,
+            AssessmentType = "Performance",
 			StartDate = DateTime.Today,
 			EndDate = DateTime.Today
-		});
+		};
+
+		await DataBase.AddAssessment(newPerfAssessment);
+		AssessmentsCollection.ItemsSource = await DataBase.GetAssessments(CurrentCourse.CourseID);
     }
 
 	private async Task ShowNotification(string title, string message, DateTime date)

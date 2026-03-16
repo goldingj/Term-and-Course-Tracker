@@ -27,7 +27,7 @@
                FontAttributes="Bold"/>
         <DatePicker Date="{Binding EndDate, StringFormat='{0:MM/dd/yyyy}'}"/>
 
-        <CollectionView ItemsSource="{Binding Courses}">
+        <CollectionView x:Name ="CoursesCollection">
             <CollectionView.ItemTemplate>
                 <DataTemplate>
                     <Border Padding ="5" StrokeThickness="1" StrokeShape="RoundRectangle 8" >

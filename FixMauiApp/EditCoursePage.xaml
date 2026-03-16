@@ -89,7 +89,7 @@
                         Clicked="AddPerfAssessmentBtn_Clicked"/>
             </HorizontalStackLayout>
             
-            <CollectionView ItemsSource="{Binding Assessments}">
+            <CollectionView x:Name="AssessmentsCollection">
                 <CollectionView.ItemTemplate>
                     <DataTemplate>
                         <Border Margin="5" StrokeThickness="1" StrokeShape="RoundRectangle 8" >
@@ -110,6 +110,7 @@
                                 <Label Text="Notify on end date?"
                                         VerticalOptions="Center"/>
                                 <Switch IsToggled="{Binding EndDateNotification}"/>
+
 
                                 <Button Text="Delete Assessment"
                                         BackgroundColor="Red"

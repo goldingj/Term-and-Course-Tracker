@@ -4,11 +4,15 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Collections.ObjectModel;
+using SQLite;
 
 namespace FixMauiApp.Models
 {
     public class Course
     {
+        [PrimaryKey, AutoIncrement]
+        public int CourseID { get; set; }
+        public int TermId { get; set; }
         public string CourseTitle { get; set; }
         public DateTime StartDate { get; set; } = DateTime.Today;
         public DateTime EndDate { get; set; }  = DateTime.Today;
@@ -23,7 +27,7 @@ namespace FixMauiApp.Models
 
 
 
-        public ObservableCollection<Assessment> Assessments { get; set; } = new ObservableCollection<Assessment>();
+        
 
     }
 }

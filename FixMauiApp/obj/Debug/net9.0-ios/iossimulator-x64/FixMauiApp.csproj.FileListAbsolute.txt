@@ -306,3 +306,4 @@ C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-ios\iossimulator-x64\
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-ios\iossimulator-x64\FixMauiApp.genruntimeconfig.cache
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-ios\iossimulator-x64\ref\FixMauiApp.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-ios\iossimulator-x64\FixMauiApp.sourcelink.json
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-ios\iossimulator-x64\build-signature\signature

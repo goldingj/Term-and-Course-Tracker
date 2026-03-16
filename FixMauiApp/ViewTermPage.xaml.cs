@@ -1,4 +1,5 @@
 using FixMauiApp.Models;
+using FixMauiApp.Logic;
 
 namespace FixMauiApp;
 
@@ -13,7 +14,14 @@ public partial class ViewTermPage : ContentPage
 		BindingContext = _term;
     }
 
-	private async void ViewCourseBtn_Clicked(object sender, EventArgs e)
+	protected override async void OnAppearing()
+	{
+		base.OnAppearing();
+		var courses = await DataBase.GetCourses(_term.TermID);
+		CoursesCollection.ItemsSource = courses;
+    }
+
+    private async void ViewCourseBtn_Clicked(object sender, EventArgs e)
 	{
 		var button = sender as Button;
 		var course = button?.BindingContext as Course;
@@ -31,7 +39,7 @@ public partial class ViewTermPage : ContentPage
 			return;
 		}
 
-		Logic.MainList.Terms.Remove(term);
-		await Navigation.PopAsync();
+		await DataBase.DeleteTerm(term);
+        await Navigation.PopAsync();
     }
 }

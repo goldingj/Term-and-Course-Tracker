@@ -1,5 +1,6 @@
 ﻿using FixMauiApp.Models;
 using FixMauiApp.Logic;
+using System.Threading.Tasks;
 
 namespace FixMauiApp
 {
@@ -8,7 +9,8 @@ namespace FixMauiApp
         public App()
         {
             InitializeComponent();
-            StartingTermInfo();
+            OnAppStart();
+            
         }
 
         protected override Window CreateWindow(IActivationState? activationState)
@@ -16,9 +18,16 @@ namespace FixMauiApp
             return new Window(new AppShell());
         }
 
-        private void StartingTermInfo()
+        private async void OnAppStart()
         {
-            if (MainList.Terms.Count == 0)
+            await DataBase.InitializeAsync();
+            await StartingTermInfo();
+        }
+
+        private async Task StartingTermInfo()
+        {
+            var currentTerms = await DataBase.GetTerms();
+            if (currentTerms.Count == 0)
             {
                 var term = new Term
                 {
@@ -27,8 +36,11 @@ namespace FixMauiApp
                     EndDate = DateTime.Now.AddMonths(6)
                 };
 
-                term.Courses.Add(new Course
+                await DataBase.AddTerm(term);
+
+                var course = new Course
                 {
+                    TermId = term.TermID,
                     CourseTitle = "Mobile Application Development",
                     StartDate = DateTime.Now,
                     EndDate = DateTime.Now.AddMonths(3),
@@ -36,29 +48,31 @@ namespace FixMauiApp
                     InstructorName = "Anika Patel",
                     InstructorPhone = "555-123-4567",
                     InstructorEmail = "anika.patel@strimeuniversity.edu"
-                });
+                };
+
+                await DataBase.AddCourse(course);
 
                 var objAssessment = new Assessment
                 {
+                    CourseId = course.CourseID,
                     AssessmentTitle = "Sit-Down Assessment",
                     StartDate = DateTime.Now.AddDays(14),
                     EndDate = DateTime.Now.AddDays(21),
                     AssessmentType = "Objective"
                 };
 
+                await DataBase.AddAssessment(objAssessment);
+
                 var perfAssessment = new Assessment
                 {
+                    CourseId = course.CourseID,
                     AssessmentTitle = "Maui Project",
                     StartDate = DateTime.Now.AddDays(30),
                     EndDate = DateTime.Now.AddDays(37),
                     AssessmentType = "Performance"
                 };
 
-                term.Courses[0].Assessments.Add(objAssessment);
-                term.Courses[0].Assessments.Add(perfAssessment);
-
-
-                MainList.Terms.Add(term);
+                await DataBase.AddAssessment(perfAssessment);
             }
         }
     }

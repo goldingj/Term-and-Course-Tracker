@@ -1,6 +1,7 @@
 namespace FixMauiApp;
 using FixMauiApp.Logic;
 using FixMauiApp.Models;
+using System.Threading.Tasks;
 
 public partial class AllTermsPage : ContentPage
 {
@@ -9,13 +10,13 @@ public partial class AllTermsPage : ContentPage
 		InitializeComponent();
 	}
 
-	protected override void OnAppearing()
+	protected override async void OnAppearing()
 	{
 		base.OnAppearing();
-		AllTermsCollectionView.ItemsSource = null;
-		AllTermsCollectionView.ItemsSource = MainList.Terms;
+		var terms = await DataBase.GetTerms();
+		AllTermsCollectionView.ItemsSource = terms;
 
-        if (MainList.Terms.Count == 0)
+        if (terms.Count == 0)
 		{
 			NoTermsMessage.IsVisible = true;
 			AllTermsCollectionView.IsVisible = false;

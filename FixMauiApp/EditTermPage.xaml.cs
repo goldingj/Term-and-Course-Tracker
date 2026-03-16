@@ -1,4 +1,6 @@
 namespace FixMauiApp;
+using SQLite;
+using FixMauiApp.Logic;
 using FixMauiApp.Models;
 
 public partial class EditTermPage : ContentPage
@@ -8,11 +10,16 @@ public partial class EditTermPage : ContentPage
 	{
 		InitializeComponent();
 		_term = term;
-
 		BindingContext = _term;
     }
 
-	private async void SaveChangesBtn_Clicked(object sender, EventArgs e)
+	protected override async void OnAppearing()
+	{
+		base.OnAppearing();
+		CoursesCollection.ItemsSource = await DataBase.GetCourses(_term.TermID);
+    }
+
+    private async void SaveChangesBtn_Clicked(object sender, EventArgs e)
 	{
 		if (string.IsNullOrWhiteSpace(_term.TermTitle))
 		{
@@ -54,14 +61,15 @@ public partial class EditTermPage : ContentPage
 			return;
 		}
 
-		term.Courses.Remove(course);
+		await DataBase.DeleteCourse(course);
     }
 
 	private async void AddCourseBtn_Clicked(object sender, EventArgs e)
 	{
 		var term = BindingContext as Term;
+		var courses = await DataBase.GetCourses(term.TermID);
 
-		if(term.Courses.Count >= 6)
+        if (courses.Count >= 6)
 		{
 			await DisplayAlert("Error", "A term can not have more than 6 courses.", "OK");
 			return;
@@ -69,13 +77,14 @@ public partial class EditTermPage : ContentPage
 
         var newCourse = new Course
 		{
-			CourseTitle = "",
+			TermId = term.TermID,
+            CourseTitle = "",
 			StartDate = DateTime.Now,
 			EndDate = DateTime.Now,
 			Status = "Planned"
 		};
 
-		term.Courses.Add(newCourse);
-		await Navigation.PushAsync(new EditCoursePage(newCourse));
+		await DataBase.AddCourse(newCourse);
+        await Navigation.PushAsync(new EditCoursePage(newCourse));
     }
 }

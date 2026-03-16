@@ -1,5 +1,6 @@
 ﻿using FixMauiApp.Logic;
 using FixMauiApp.Models;
+using System.Threading.Tasks;
 
 namespace FixMauiApp
 {
@@ -19,11 +20,11 @@ namespace FixMauiApp
             LoadCurrentTerm();
         }
 
-        private void LoadCurrentTerm()
+        private async Task LoadCurrentTerm()
         {
             var today = DateTime.Today;
-
-            CurrentTerm = MainList.Terms.FirstOrDefault(t => t.StartDate <= today && t.EndDate >= today);
+            var terms = await DataBase.GetTerms();
+            CurrentTerm = terms.FirstOrDefault(t => t.StartDate <= today && t.EndDate >= today);
 
             if (CurrentTerm == null)
             {
@@ -38,7 +39,8 @@ namespace FixMauiApp
                 StartDateLabel.Text = CurrentTerm.StartDate.ToString("MMMM dd, yyyy");
                 EndDateLabel.Text = CurrentTerm.EndDate.ToString("MMMM dd, yyyy");
 
-                CoursesCollectionView.ItemsSource = CurrentTerm.Courses;
+                var courses = await DataBase.GetCourses(CurrentTerm.TermID);
+                CoursesCollectionView.ItemsSource = courses;
             }
 
             
