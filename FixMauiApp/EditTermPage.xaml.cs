@@ -87,4 +87,18 @@ public partial class EditTermPage : ContentPage
 		await DataBase.AddCourse(newCourse);
         await Navigation.PushAsync(new EditCoursePage(newCourse));
     }
+
+    private async void DeleteTermBtn_Clicked(object sender, EventArgs e)
+    {
+        var term = BindingContext as Term;
+
+        var confirm = await DisplayAlert("Confirm Delete", "Are you sure you want to delete this term?", "Yes", "No");
+        if (!confirm)
+        {
+            return;
+        }
+
+        await DataBase.DeleteTerm(term);
+        await Navigation.PopAsync();
+    }
 }

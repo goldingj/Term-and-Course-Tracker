@@ -54,6 +54,11 @@
             Text="Save Changes"
             Clicked="SaveChangesBtn_Clicked"/>
 
+            <Button Text="Delete Term"
+                    BackgroundColor="Red"
+                    TextColor="White"
+                    Clicked="DeleteTermBtn_Clicked"/>
+
         </VerticalStackLayout>
     </ScrollView>
 </ContentPage>

@@ -109,24 +109,49 @@ public partial class EditCoursePage : ContentPage
         await Navigation.PopAsync();
     }
 
-	private async void DeleteAssessmentBtn_Clicked(object sender, EventArgs e)
+	private async void DeleteObjAssessmentBtn_Clicked(object sender, EventArgs e)
 	{
-		var button = sender as Button;
-		var assessment = button.BindingContext as Assessment;
+		var assessments = (await DataBase.GetAssessments(CurrentCourse.CourseID)).FirstOrDefault(a => a.AssessmentType == "Objective");
 
-        bool confirm = await DisplayAlert("Confirm Delete", "Are you sure you want to delete this course?", "Yes", "No");
-		
-		if (!confirm)
+		if (assessments == null)
 		{
 			return;
 		}
 
-		await DataBase.DeleteAssessment(assessment);
+		bool confirm = await DisplayAlert("Confirm Delete", "Are you sure you want to delete the objective assessment?", "Yes", "No");
+
+		if (!confirm)
+		{ 
+			return; 
+		}
+
+		await DataBase.DeleteAssessment(assessments);
 		AssessmentsCollection.ItemsSource = await DataBase.GetAssessments(CurrentCourse.CourseID);
 
     }
 
-	private async void AddObjAssessmentBtn_Clicked(object sender, EventArgs e)
+    private async void DeletePerfAssessmentBtn_Clicked(object sender, EventArgs e)
+    {
+        var assessments = (await DataBase.GetAssessments(CurrentCourse.CourseID)).FirstOrDefault(a => a.AssessmentType == "Performance");
+
+        if (assessments == null)
+        {
+            return;
+        }
+
+        bool confirm = await DisplayAlert("Confirm Delete", "Are you sure you want to delete the performance assessment?", "Yes", "No");
+
+        if (!confirm)
+        {
+            return;
+        }
+
+        await DataBase.DeleteAssessment(assessments);
+        AssessmentsCollection.ItemsSource = await DataBase.GetAssessments(CurrentCourse.CourseID);
+
+    }
+
+    private async void AddObjAssessmentBtn_Clicked(object sender, EventArgs e)
 	{
 		var assessments = await DataBase.GetAssessments(CurrentCourse.CourseID);
 

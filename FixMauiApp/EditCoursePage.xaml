@@ -85,8 +85,16 @@
             <HorizontalStackLayout Spacing="10">
                 <Button Text="Add Objective Assessment"
                         Clicked="AddObjAssessmentBtn_Clicked"/>
+                <Button Text="Delete Objective Assessment"
+                        BackgroundColor="Red"
+                        TextColor="White"
+                        Clicked="DeleteObjAssessmentBtn_Clicked"/>
                 <Button Text="Add Performance Assessment"
                         Clicked="AddPerfAssessmentBtn_Clicked"/>
+                <Button Text="Delete Performance Assessment"
+                        BackgroundColor="Red"
+                        TextColor="White"
+                        Clicked="DeletePerfAssessmentBtn_Clicked"/>
             </HorizontalStackLayout>
             
             <CollectionView x:Name="AssessmentsCollection">
@@ -112,12 +120,10 @@
                                 <Switch IsToggled="{Binding EndDateNotification}"/>
 
 
-                                <Button Text="Delete Assessment"
-                                        BackgroundColor="Red"
-                                        TextColor="White"
-                                        Clicked="DeleteAssessmentBtn_Clicked"/>
+                                
 
                             </HorizontalStackLayout>
+                            
                         </Border>
                     </DataTemplate>
                 </CollectionView.ItemTemplate>
