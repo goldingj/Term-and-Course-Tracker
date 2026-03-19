@@ -15,6 +15,11 @@ C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccataly
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Maui.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Maui.Essentials.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Maui.Graphics.dll
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Plugin.LocalNotification.dll
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\SQLite-net.dll
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\SQLitePCLRaw.batteries_v2.dll
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\SQLitePCLRaw.core.dll
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\SQLitePCLRaw.provider.e_sqlite3.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\ar\Microsoft.Maui.Controls.resources.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\ca\Microsoft.Maui.Controls.resources.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\cs\Microsoft.Maui.Controls.resources.dll
@@ -49,6 +54,7 @@ C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccataly
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\zh-HK\Microsoft.Maui.Controls.resources.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\zh-Hans\Microsoft.Maui.Controls.resources.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\zh-Hant\Microsoft.Maui.Controls.resources.dll
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libe_sqlite3.dylib
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.CSharp.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.VisualBasic.Core.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.VisualBasic.dll
@@ -246,6 +252,10 @@ C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccataly
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libxamarin-dotnet-nativeaot.a
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libxamarin-dotnet.a
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\libxamarin-dotnet.dylib
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.Maui.Controls.HotReload.Forms.dll
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.VisualStudio.DesignTools.MobileTapContracts.dll
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.VisualStudio.DesignTools.TapContract.dll
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Microsoft.VisualStudio.DesignTools.XamlTapContract.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\FixMauiApp.csproj.AssemblyReference.cache
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\mauiimage.inputs
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\mauifont.inputs
@@ -287,6 +297,7 @@ C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-maccatalyst\maccataly
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\FixMauiApp.AssemblyInfoInputs.cache
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\FixMauiApp.AssemblyInfo.cs
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\FixMauiApp.csproj.CoreCompileInputs.cache
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\FixMauiApp.sourcelink.json
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\XamlC.stamp
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\FixMauiApp.csproj.Up2Date
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\FixMauiApp.dll
@@ -294,4 +305,3 @@ C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-maccatalyst\maccataly
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\FixMauiApp.pdb
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\FixMauiApp.genruntimeconfig.cache
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\ref\FixMauiApp.dll
-C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\FixMauiApp.sourcelink.json

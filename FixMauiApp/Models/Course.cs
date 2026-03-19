@@ -25,9 +25,10 @@ namespace FixMauiApp.Models
         public bool StartDateNotification { get; set; }= false;
         public bool EndDateNotification { get; set; }= false;
 
+        [Ignore]
+        public List<Assessment> Assessments { get; set; } = new List<Assessment>();
 
 
-        
 
     }
 }

@@ -1,14 +1,18 @@
 ﻿using FixMauiApp.Models;
 using FixMauiApp.Logic;
 using System.Threading.Tasks;
+using Plugin.LocalNotification;
+using FixMauiApp.Services;
 
 namespace FixMauiApp
 {
     public partial class App : Application
     {
+        public static INotificationManager NotificationManager { get; private set; }
         public App()
         {
             InitializeComponent();
+            NotificationManager = new NotificationManagerService();
             OnAppStart();
             
         }
@@ -23,6 +27,8 @@ namespace FixMauiApp
             await DataBase.InitializeAsync();
             await StartingTermInfo();
         }
+
+        
 
         private async Task StartingTermInfo()
         {

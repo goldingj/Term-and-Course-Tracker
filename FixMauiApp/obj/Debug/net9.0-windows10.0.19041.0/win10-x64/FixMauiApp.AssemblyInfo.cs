@@ -18,7 +18,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FixMauiApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+a386b5bb9c43fe31a4d8f2fd1f0cf677aa8ed2cd")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+f07a1964821463f131eaa6acfdda12cfc447c431")]
 [assembly: System.Reflection.AssemblyProductAttribute("FixMauiApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FixMauiApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

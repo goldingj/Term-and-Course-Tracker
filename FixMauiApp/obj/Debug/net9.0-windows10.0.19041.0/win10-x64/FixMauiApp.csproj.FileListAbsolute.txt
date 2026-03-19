@@ -346,6 +346,8 @@ C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\w
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.Maui.Essentials.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.Maui.Graphics.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.Maui.Graphics.Win2D.WinUI.Desktop.dll
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.Toolkit.Uwp.Notifications.dll
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.Win32.SystemEvents.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.Graphics.Imaging.Projection.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.InteractiveExperiences.Projection.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.Security.Authentication.OAuth.Projection.dll
@@ -371,6 +373,12 @@ C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\w
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.Windows.System.Projection.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.Windows.Widgets.Projection.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.WindowsAppRuntime.Bootstrap.Net.dll
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Plugin.LocalNotification.dll
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\SQLite-net.dll
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\SQLitePCLRaw.batteries_v2.dll
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\SQLitePCLRaw.core.dll
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\System.Drawing.Common.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\ar\Microsoft.Maui.Controls.resources.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\ca\Microsoft.Maui.Controls.resources.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\cs\Microsoft.Maui.Controls.resources.dll
@@ -409,8 +417,13 @@ C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\w
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\WebView2Loader.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.Windows.ApplicationModel.Background.UniversalBGTask.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.WindowsAppRuntime.Bootstrap.dll
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\e_sqlite3.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.Windows.SDK.NET.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\WinRT.Runtime.dll
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.Maui.Controls.HotReload.Forms.dll
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.VisualStudio.DesignTools.MobileTapContracts.dll
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.VisualStudio.DesignTools.TapContract.dll
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.VisualStudio.DesignTools.XamlTapContract.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.Web.WebView2.Core.Projection.dll
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.UI.pri
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.UI.Xaml.Controls.pri
@@ -491,6 +504,7 @@ C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-windows10.0.19041.0\w
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\FixMauiApp.AssemblyInfoInputs.cache
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\FixMauiApp.AssemblyInfo.cs
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\FixMauiApp.csproj.CoreCompileInputs.cache
+C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\FixMauiApp.sourcelink.json
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\XamlC.stamp
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\FixMauiApp.csproj.Up2Date
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\FixMauiApp.dll
@@ -513,13 +527,3 @@ C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-windows10.0.19041.0\w
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\qualifiers.txt
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\qualifiers.txt.intermediate
 C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\MultipleQualifiersPerDimensionFound.txt
-C:\Users\jgold\maui\FixMauiApp\FixMauiApp\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\FixMauiApp.sourcelink.json
-C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.Toolkit.Uwp.Notifications.dll
-C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.Win32.SystemEvents.dll
-C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Plugin.LocalNotification.dll
-C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\SQLite-net.dll
-C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\SQLitePCLRaw.batteries_v2.dll
-C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\SQLitePCLRaw.core.dll
-C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\SQLitePCLRaw.provider.e_sqlite3.dll
-C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\System.Drawing.Common.dll
-C:\Users\jgold\maui\FixMauiApp\FixMauiApp\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\e_sqlite3.dll

@@ -3,6 +3,7 @@ using System.Net.Mail;
 using Plugin.LocalNotification;
 using SQLite;
 using FixMauiApp.Logic;
+using FixMauiApp.Services;
 
 namespace FixMauiApp;
 
@@ -20,7 +21,8 @@ public partial class EditCoursePage : ContentPage
 	protected override async void OnAppearing()
 	{
 		base.OnAppearing();
-		AssessmentsCollection.ItemsSource = await DataBase.GetAssessments(CurrentCourse.CourseID);
+		CurrentCourse.Assessments= await DataBase.GetAssessments(CurrentCourse.CourseID);
+		AssessmentsCollection.ItemsSource = CurrentCourse.Assessments;
     }
 
     private bool IsValidEmail(string email)
@@ -47,7 +49,7 @@ public partial class EditCoursePage : ContentPage
 			string.IsNullOrWhiteSpace(course.InstructorEmail))
         {
 			await DisplayAlert("Error", "Please fill in all required fields.", "OK");
-
+			return;
         }
 
 		if (!IsValidEmail(course.InstructorEmail))
@@ -63,11 +65,14 @@ public partial class EditCoursePage : ContentPage
 			return;
 		}
 
-			var assessments = await DataBase.GetAssessments(CurrentCourse.CourseID);
+			var assessments = await DataBase.GetAssessments(course.CourseID);
+
+		
 
         foreach (var assessment in assessments)
 		{
-			if (assessment.StartDate < CurrentCourse.StartDate || assessment.EndDate > CurrentCourse.EndDate)
+
+            if (assessment.StartDate < CurrentCourse.StartDate || assessment.EndDate > CurrentCourse.EndDate)
 			{
 				await DisplayAlert("Error", $"Assessment '{assessment.AssessmentTitle}' dates must be within the course dates.", "OK");
 				return;
@@ -80,32 +85,43 @@ public partial class EditCoursePage : ContentPage
             }
         }
 
-
-        if (CurrentCourse.StartDateNotification && CurrentCourse.StartDate > DateTime.Now)
-		{
-			await ShowNotification("Course Starting Soon", $"{CurrentCourse.CourseTitle} starts on {CurrentCourse.StartDate:d}.", CurrentCourse.StartDate.AddDays(-1));
-        }
-
-		if (CurrentCourse.EndDateNotification && CurrentCourse.EndDate > DateTime.Now)
-		{
-			await ShowNotification("Course Ending Soon", $"{CurrentCourse.CourseTitle} ends on {CurrentCourse.EndDate:d}.", CurrentCourse.EndDate.AddDays(-1));
-        }
-
 		
+
+		await DataBase.UpdateCourse(course);
+
+       
+        foreach (var assessment in assessments)
+        {
+            await DataBase.UpdateAssessment(assessment);
+           
+        }
+
+        if (course.StartDateNotification && CurrentCourse.StartDate > DateTime.Now)
+		{
+			await App.NotificationManager.ShowNotification("Course Starting Soon", $"{course.CourseTitle} starts on {course.StartDate:d}.", CurrentCourse.StartDate, course.CourseID * 1000 + 1);
+			
+        }
+
+		if (course.EndDateNotification && CurrentCourse.EndDate > DateTime.Now)
+		{
+			await App.NotificationManager.ShowNotification("Course Ending Soon", $"{course.CourseTitle} ends on {course.EndDate:d}.", CurrentCourse.EndDate, course.CourseID * 1000 + 2);
+        }
+
+        
 
         foreach (var assessment in assessments)
 		{
 			if (assessment.StartDateNotification && assessment.StartDate > DateTime.Now)
 			{
-				await ShowNotification("Assessment Starting Soon", $"{assessment.AssessmentTitle} starts on {assessment.StartDate:d}.", assessment.StartDate.AddDays(-1));
+				await App.NotificationManager.ShowNotification("Assessment Starting Soon", $"{assessment.AssessmentTitle} starts on {assessment.StartDate:d}.", assessment.StartDate, assessment.AssessmentID * 2000 + 101);
             }
 
 			if (assessment.EndDateNotification && assessment.EndDate > DateTime.Now)
 			{
-				await ShowNotification("Assessment Ending Soon", $"{assessment.AssessmentTitle} ends on {assessment.EndDate:d}.", assessment.EndDate.AddDays(-1));
+				await App.NotificationManager.ShowNotification("Assessment Ending Soon", $"{assessment.AssessmentTitle} ends on {assessment.EndDate:d}.", assessment.EndDate, assessment.AssessmentID * 2000 + 102);
             }
         }
-		await DataBase.UpdateCourse(course);
+		
         await Navigation.PopAsync();
     }
 
@@ -195,13 +211,14 @@ public partial class EditCoursePage : ContentPage
 		AssessmentsCollection.ItemsSource = await DataBase.GetAssessments(CurrentCourse.CourseID);
     }
 
-	private async Task ShowNotification(string title, string message, DateTime date)
+	private async Task ShowNotification(string title, string message, DateTime date, int id)
 	{
 		var request = new NotificationRequest
 		{
-			Title = title,
+			NotificationId = id,
+            Title = title,
 			Description = message,
-			Schedule =
+			Schedule = new NotificationRequestSchedule
 			{
 				NotifyTime = date
 			}

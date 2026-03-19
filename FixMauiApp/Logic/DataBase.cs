@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-
 using SQLite;
 using FixMauiApp.Models;
 
@@ -32,6 +31,7 @@ namespace FixMauiApp.Logic
 
 
         public static Task<List<Course>> GetCourses(int termId) => _database.Table<Course>().Where(c =>c.TermId == termId).ToListAsync();
+        public static Task<Course> GetCourse(int courseId) => _database.Table<Course>().Where(c => c.CourseID == courseId).FirstOrDefaultAsync();
         public static Task<int> AddCourse(Course course) => _database.InsertAsync(course);
         public static Task<int> UpdateCourse(Course course) => _database.UpdateAsync(course);
         public static Task<int> DeleteCourse(Course course) => _database.DeleteAsync(course);

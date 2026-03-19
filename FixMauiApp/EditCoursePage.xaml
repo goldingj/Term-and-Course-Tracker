@@ -101,7 +101,7 @@
                 <CollectionView.ItemTemplate>
                     <DataTemplate>
                         <Border Margin="5" StrokeThickness="1" StrokeShape="RoundRectangle 8" >
-                            <HorizontalStackLayout Spacing="10">
+                            <VerticalStackLayout Spacing="10">
                                 <Label Text="{Binding AssessmentType}"/>
                                 <Entry Text="{Binding AssessmentTitle}"/>
 
@@ -119,7 +119,7 @@
                                         VerticalOptions="Center"/>
                                 <Switch IsToggled="{Binding EndDateNotification}"/>
                                 
-                            </HorizontalStackLayout>
+                            </VerticalStackLayout>
                             
                         </Border>
                     </DataTemplate>
